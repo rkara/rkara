@@ -9,7 +9,7 @@ Building growth and onboarding experiences on [Dropbox Dash](https://www.dropbox
 ## What I work on
 
 **At Dropbox**
-Leading frontend architecture for Dash's growth and onboarding surfaces. I build reusable React/TypeScript abstractions used across teams, optimize client-side performance, and mentor engineers through design and code reviews.
+Senior frontend engineer on Dash, an AI-powered productivity product. I build reusable React/TypeScript abstractions used across teams, optimize client-side performance, and mentor engineers through design and code reviews.
 
 **Independently**
 Creator of [RunMark](https://runmark.app) — a constraint-aware production scheduling and traceability tool for process manufacturers. Includes an AI production assistant for natural language planning queries.
